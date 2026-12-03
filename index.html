@@ -236,20 +236,20 @@
         // █████████████████████████████████████████████████████████████████████
         // ███ PASTE YOUR DOWNLOAD LINK BELOW BETWEEN THE QUOTES               ███
         // █████████████████████████████████████████████████████████████████████
-        const DOWNLOAD_LINK = "PASTE_YOUR_DOWNLOAD_LINK_HERE";
+        const DOWNLOAD_LINK = "https://github.com/rekhapandit9117-design/b-premiums-official/releases/download/B-premiums-official/B-PREMIUMS.apk";
         // █████████████████████████████████████████████████████████████████████
         // =====================================================================
 
         const downloadBtn = document.getElementById("directDownloadBtn");
         const statusMsg = document.getElementById("downloadStatusMsg");
 
-        if (DOWNLOAD_LINK && DOWNLOAD_LINK.trim() !== "" && DOWNLOAD_LINK !== "PASTE_YOUR_DOWNLOAD_LINK_HERE") {
+        if (DOWNLOAD_LINK && DOWNLOAD_LINK.trim() !== "" && DOWNLOAD_LINK !== "https://github.com/rekhapandit9117-design/b-premiums-official/releases/download/B-premiums-official/B-PREMIUMS.apk) {
             downloadBtn.href = DOWNLOAD_LINK.trim();
         }
 
         function handleDownloadClick(event) {
             const cleanUrl = (DOWNLOAD_LINK || "").trim();
-            if (!cleanUrl || cleanUrl === "PASTE_YOUR_DOWNLOAD_LINK_HERE") {
+            if (!cleanUrl || cleanUrl === "https://github.com/rekhapandit9117-design/b-premiums-official/releases/download/B-premiums-official/B-PREMIUMS.apk) {
                 event.preventDefault();
                 statusMsg.textContent = "Downloading...";
                 statusMsg.className = "text-[11px] text-amber-300 font-semibold";
